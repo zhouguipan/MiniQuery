@@ -209,7 +209,8 @@ data class SkinResp(
 data class SkinItem(
     val id: String? = null,
     val name: String? = null,
-    val head: String? = null              // 角色图标编号
+    val head: String? = null,              // 角色图标编号
+    val cos_url: String?
 )
 
 data class GiftResp(

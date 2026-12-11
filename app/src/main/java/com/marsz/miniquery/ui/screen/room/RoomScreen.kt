@@ -154,7 +154,7 @@ fun RoomScreen(
 
                         item(key = "tip") {
                             Text(
-                                text = "房间信息由第三方接口提供，可能有延迟",
+                                text = "房间信息由游戏接口提供，可能有延迟",
                                 style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 textAlign = TextAlign.Center,

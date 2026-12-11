@@ -16,6 +16,9 @@ import com.marsz.miniquery.ui.screen.gift.GiftScreen
 import com.marsz.miniquery.ui.screen.home.HomeScreen
 import com.marsz.miniquery.ui.screen.map.MapScreen
 import com.marsz.miniquery.ui.screen.room.RoomScreen
+import com.marsz.miniquery.ui.screen.relation.FriendListScreen
+import com.marsz.miniquery.ui.screen.relation.FollowListScreen
+import com.marsz.miniquery.ui.screen.relation.BlacklistScreen
 import com.marsz.miniquery.ui.screen.settings.AboutScreen
 import com.marsz.miniquery.ui.screen.settings.PrivacyScreen
 import com.marsz.miniquery.ui.screen.settings.SettingsScreen
@@ -124,6 +127,30 @@ fun AppNavHost(
 
         composable(Routes.ROOM) {
             RoomScreen(
+                vm = vm,
+                onBack = { navController.popBackStack() },
+                onQueryMember = queryMember
+            )
+        }
+
+        composable(Routes.FRIEND_LIST) {
+            FriendListScreen(
+                vm = vm,
+                onBack = { navController.popBackStack() },
+                onQueryMember = queryMember
+            )
+        }
+
+        composable(Routes.FOLLOW_LIST) {
+            FollowListScreen(
+                vm = vm,
+                onBack = { navController.popBackStack() },
+                onQueryMember = queryMember
+            )
+        }
+
+        composable(Routes.BLACKLIST) {
+            BlacklistScreen(
                 vm = vm,
                 onBack = { navController.popBackStack() },
                 onQueryMember = queryMember
